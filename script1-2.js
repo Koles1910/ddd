@@ -378,6 +378,10 @@ loadRiddles(cb) {
         {"id":365,"answer":"Matka zarazy"},
 		{"id":366,"answer":"3"},
 		{"id":367,"answer":"Trujące moczary wiedźm"},
+		{"id":381,"answer":"Cyber-Mikołaj v2"},
+		{"id":382,"answer":"3"},
+		{"id":383,"answer":"Zmechanizowany magazyn prezentów"},
+		{"id":384,"answer":"Protokół Zmierzch"},
 		{"id":368,"answer":"Dynie"}
 		
     ]);
