@@ -521,6 +521,12 @@ loadRiddles(cb) {
                             [81, "ssjb"],
                             [116, "ssj_uio"]
                         ];
+						          case 8:
+                        return [
+                            [141, "ssj1"],
+                            [139, "ssj2"],
+                            [138, "ssj3"]
+                        ];
                     default:
                         return [];
                 }
