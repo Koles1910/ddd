@@ -325,6 +325,7 @@ loadRiddles(cb) {
         {"id":29,"answer":"N"},
         {"id":30,"answer":"36"},
         {"id":31,"answer":"24"},
+        {"id":33,"answer":"ogień"},
         {"id":27,"answer":"6"},
         {"id":75,"answer":"10"},
         {"id":86,"answer":"1"},
