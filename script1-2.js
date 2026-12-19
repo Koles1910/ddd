@@ -526,7 +526,8 @@ loadRiddles(cb) {
                             [141, "ssj1"],
                             [139, "ssj2"],
                             [138, "ssj3"],
-							[142, "ssj4"]
+							[142, "ssj4"],
+							[39, "ssj5"]
                         ];
                     default:
                         return [];
