@@ -327,6 +327,7 @@ loadRiddles(cb) {
         {"id":31,"answer":"24"},
         {"id":33,"answer":"ogień"},
         {"id":39,"answer":"ACHERON"},
+        {"id":41,"answer":"Ogarou"},
         {"id":27,"answer":"6"},
         {"id":75,"answer":"10"},
         {"id":86,"answer":"1"},
